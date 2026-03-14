@@ -1,0 +1,191 @@
+[
+  {
+    "bin_prefix": "4012",
+    "bank_name": "HDFC BANK",
+    "merchant_category": "ELECTRONICS",
+    "tenure_in_month": 6,
+    "conversion_rate": 0.7
+  },
+  {
+    "bin_prefix": "4000",
+    "bank_name": "HDFC BANK",
+    "merchant_category": "ELECTRONICS",
+    "tenure_in_month": 6,
+    "conversion_rate": 0.7
+  },
+  {
+    "bin_prefix": "5241",
+    "bank_name": "HDFC BANK",
+    "merchant_category": "ELECTRONICS",
+    "tenure_in_month": 6,
+    "conversion_rate": 0.68
+  },
+  {
+    "bin_prefix": "4012",
+    "bank_name": "HDFC BANK",
+    "merchant_category": "ELECTRONICS",
+    "tenure_in_month": 12,
+    "conversion_rate": 0.5
+  },
+  {
+    "bin_prefix": "4000",
+    "bank_name": "HDFC BANK",
+    "merchant_category": "ELECTRONICS",
+    "tenure_in_month": 12,
+    "conversion_rate": 0.5
+  },
+  {
+    "bin_prefix": "5123",
+    "bank_name": "ICICI BANK",
+    "merchant_category": "ELECTRONICS",
+    "tenure_in_month": 6,
+    "conversion_rate": 0.65
+  },
+  {
+    "bin_prefix": "4375",
+    "bank_name": "ICICI BANK",
+    "merchant_category": "ELECTRONICS",
+    "tenure_in_month": 6,
+    "conversion_rate": 0.65
+  },
+  {
+    "bin_prefix": "4111",
+    "bank_name": "AXIS BANK",
+    "merchant_category": "ELECTRONICS",
+    "tenure_in_month": 6,
+    "conversion_rate": 0.55
+  },
+  {
+    "bin_prefix": "4012",
+    "bank_name": "HDFC BANK",
+    "merchant_category": "JEWELLERY",
+    "tenure_in_month": 12,
+    "conversion_rate": 0.62
+  },
+  {
+    "bin_prefix": "4012",
+    "bank_name": "HDFC BANK",
+    "merchant_category": "JEWELLERY",
+    "tenure_in_month": 6,
+    "conversion_rate": 0.44
+  },
+  {
+    "bin_prefix": "4012",
+    "bank_name": "HDFC BANK",
+    "merchant_category": "APPAREL",
+    "tenure_in_month": 3,
+    "conversion_rate": 0.38
+  },
+  {
+    "bin_prefix": "4012",
+    "bank_name": "HDFC BANK",
+    "merchant_category": "APPAREL",
+    "tenure_in_month": 6,
+    "conversion_rate": 0.29
+  },
+  {
+    "bin_prefix": "4012",
+    "bank_name": "HDFC BANK",
+    "merchant_category": "FURNITURE",
+    "tenure_in_month": 12,
+    "conversion_rate": 0.58
+  },
+  {
+    "bin_prefix": "4012",
+    "bank_name": "HDFC BANK",
+    "merchant_category": "FURNITURE",
+    "tenure_in_month": 6,
+    "conversion_rate": 0.41
+  },
+  {
+    "bin_prefix": "4000",
+    "bank_name": "HDFC BANK",
+    "merchant_category": "JEWELLERY",
+    "tenure_in_month": 12,
+    "conversion_rate": 0.62
+  },
+  {
+    "bin_prefix": "4000",
+    "bank_name": "HDFC BANK",
+    "merchant_category": "APPAREL",
+    "tenure_in_month": 3,
+    "conversion_rate": 0.38
+  },
+  {
+    "bin_prefix": "4000",
+    "bank_name": "HDFC BANK",
+    "merchant_category": "FURNITURE",
+    "tenure_in_month": 12,
+    "conversion_rate": 0.58
+  },
+  {
+    "bin_prefix": "5123",
+    "bank_name": "ICICI BANK",
+    "merchant_category": "JEWELLERY",
+    "tenure_in_month": 12,
+    "conversion_rate": 0.55
+  },
+  {
+    "bin_prefix": "5123",
+    "bank_name": "ICICI BANK",
+    "merchant_category": "JEWELLERY",
+    "tenure_in_month": 6,
+    "conversion_rate": 0.4
+  },
+  {
+    "bin_prefix": "5123",
+    "bank_name": "ICICI BANK",
+    "merchant_category": "APPAREL",
+    "tenure_in_month": 3,
+    "conversion_rate": 0.33
+  },
+  {
+    "bin_prefix": "5123",
+    "bank_name": "ICICI BANK",
+    "merchant_category": "FURNITURE",
+    "tenure_in_month": 12,
+    "conversion_rate": 0.51
+  },
+  {
+    "bin_prefix": "4375",
+    "bank_name": "ICICI BANK",
+    "merchant_category": "JEWELLERY",
+    "tenure_in_month": 12,
+    "conversion_rate": 0.55
+  },
+  {
+    "bin_prefix": "4375",
+    "bank_name": "ICICI BANK",
+    "merchant_category": "APPAREL",
+    "tenure_in_month": 3,
+    "conversion_rate": 0.33
+  },
+  {
+    "bin_prefix": "4375",
+    "bank_name": "ICICI BANK",
+    "merchant_category": "FURNITURE",
+    "tenure_in_month": 12,
+    "conversion_rate": 0.51
+  },
+  {
+    "bin_prefix": "4111",
+    "bank_name": "AXIS BANK",
+    "merchant_category": "JEWELLERY",
+    "tenure_in_month": 6,
+    "conversion_rate": 0.48
+  },
+  {
+    "bin_prefix": "4111",
+    "bank_name": "AXIS BANK",
+    "merchant_category": "APPAREL",
+    "tenure_in_month": 3,
+    "conversion_rate": 0.31
+  },
+  {
+    "bin_prefix": "4111",
+    "bank_name": "AXIS BANK",
+    "merchant_category": "FURNITURE",
+    "tenure_in_month": 12,
+    "conversion_rate": 0.46
+  }
+]

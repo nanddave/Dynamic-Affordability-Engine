@@ -1,0 +1,65 @@
+{
+  "response_code": 1,
+  "issuer": [
+    {
+      "issuer_name": "ICICI BANK",
+      "is_debit_emi_issuer": false,
+      "list_emi_tenure": [
+        {
+          "tenure_id": "icici-6-no-cost",
+          "tenure_in_month": 6,
+          "monthly_installment": 299000,
+          "min_amount_paisa": 500000,
+          "bank_interest_rate": 0.0,
+          "total_offered_discount_cashback_amount": 21000,
+          "loan_amount": 1800000,
+          "auth_amount": 1800000,
+          "offer_scheme": {
+            "scheme_id": "SCH-ICICI-6-NC",
+            "program_type": "EMI",
+            "subvention_type": 1,
+            "brand_offer": false
+          }
+        },
+        {
+          "tenure_id": "icici-12-standard",
+          "tenure_in_month": 12,
+          "monthly_installment": 166000,
+          "min_amount_paisa": 500000,
+          "bank_interest_rate": 14.0,
+          "total_offered_discount_cashback_amount": 0,
+          "loan_amount": 1800000,
+          "auth_amount": 1800000,
+          "offer_scheme": {
+            "scheme_id": "SCH-ICICI-12-STD",
+            "program_type": "EMI",
+            "subvention_type": 3,
+            "brand_offer": false
+          }
+        }
+      ]
+    },
+    {
+      "issuer_name": "HDFC BANK",
+      "is_debit_emi_issuer": false,
+      "list_emi_tenure": [
+        {
+          "tenure_id": "hdfc-6-no-cost",
+          "tenure_in_month": 6,
+          "monthly_installment": 300000,
+          "min_amount_paisa": 500000,
+          "bank_interest_rate": 0.0,
+          "total_offered_discount_cashback_amount": 24000,
+          "loan_amount": 1800000,
+          "auth_amount": 1800000,
+          "offer_scheme": {
+            "scheme_id": "SCH-HDFC-6-NC",
+            "program_type": "EMI",
+            "subvention_type": 1,
+            "brand_offer": false
+          }
+        }
+      ]
+    }
+  ]
+}

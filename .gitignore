@@ -1,0 +1,14 @@
+.env
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+frontend/node_modules/
+frontend/dist/
+
+demo.sqlite3
+
+dynamic_affordability_engine.egg-info/
+
+.DS_Store

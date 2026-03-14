@@ -1,0 +1,81 @@
+{
+  "response_code": 1,
+  "issuer": [
+    {
+      "issuer_name": "BAJAJ FINSERV",
+      "is_debit_emi_issuer": true,
+      "list_emi_tenure": [
+        {
+          "tenure_id": "bajaj-6-low",
+          "tenure_in_month": 6,
+          "monthly_installment": 305000,
+          "min_amount_paisa": 500000,
+          "bank_interest_rate": 5.0,
+          "total_offered_discount_cashback_amount": 8000,
+          "loan_amount": 1800000,
+          "auth_amount": 1800000,
+          "offer_scheme": {
+            "scheme_id": "SCH-BAJAJ-6-LC",
+            "program_type": "EMI",
+            "subvention_type": 2,
+            "brand_offer": false
+          }
+        }
+      ]
+    },
+    {
+      "issuer_name": "HDFC BANK",
+      "is_debit_emi_issuer": false,
+      "list_emi_tenure": [
+        {
+          "tenure_id": "hdfc-3-no-cost",
+          "tenure_in_month": 3,
+          "monthly_installment": 600000,
+          "min_amount_paisa": 500000,
+          "bank_interest_rate": 0.0,
+          "total_offered_discount_cashback_amount": 12000,
+          "loan_amount": 1800000,
+          "auth_amount": 1800000,
+          "offer_scheme": {
+            "scheme_id": "SCH-HDFC-3-NC",
+            "program_type": "EMI",
+            "subvention_type": 1,
+            "brand_offer": true
+          }
+        },
+        {
+          "tenure_id": "hdfc-6-no-cost",
+          "tenure_in_month": 6,
+          "monthly_installment": 300000,
+          "min_amount_paisa": 500000,
+          "bank_interest_rate": 0.0,
+          "total_offered_discount_cashback_amount": 24000,
+          "loan_amount": 1800000,
+          "auth_amount": 1800000,
+          "offer_scheme": {
+            "scheme_id": "SCH-HDFC-6-NC",
+            "program_type": "EMI",
+            "subvention_type": 1,
+            "brand_offer": true
+          }
+        },
+        {
+          "tenure_id": "hdfc-12-standard",
+          "tenure_in_month": 12,
+          "monthly_installment": 165000,
+          "min_amount_paisa": 900000,
+          "bank_interest_rate": 13.0,
+          "total_offered_discount_cashback_amount": 0,
+          "loan_amount": 1800000,
+          "auth_amount": 1800000,
+          "offer_scheme": {
+            "scheme_id": "SCH-HDFC-12-STD",
+            "program_type": "EMI",
+            "subvention_type": 3,
+            "brand_offer": false
+          }
+        }
+      ]
+    }
+  ]
+}

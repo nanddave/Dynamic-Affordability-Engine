@@ -1,0 +1,71 @@
+{
+  "response_code": 1,
+  "issuer": [
+    {
+      "issuer_name": "AXIS BANK",
+      "is_debit_emi_issuer": true,
+      "list_emi_tenure": [
+        {
+          "tenure_id": "axis-6-no-cost",
+          "tenure_in_month": 6,
+          "monthly_installment": 301000,
+          "min_amount_paisa": 500000,
+          "bank_interest_rate": 0.0,
+          "total_offered_discount_cashback_amount": 22000,
+          "loan_amount": 1800000,
+          "auth_amount": 1800000,
+          "offer_scheme": {
+            "scheme_id": "SCH-AXIS-6-NC",
+            "program_type": "EMI",
+            "subvention_type": 1,
+            "brand_offer": false
+          }
+        }
+      ]
+    },
+    {
+      "issuer_name": "AXIS BANK",
+      "is_debit_emi_issuer": false,
+      "list_emi_tenure": [
+        {
+          "tenure_id": "axis-12-standard",
+          "tenure_in_month": 12,
+          "monthly_installment": 167000,
+          "min_amount_paisa": 500000,
+          "bank_interest_rate": 14.0,
+          "total_offered_discount_cashback_amount": 0,
+          "loan_amount": 1800000,
+          "auth_amount": 1800000,
+          "offer_scheme": {
+            "scheme_id": "SCH-AXIS-12-STD",
+            "program_type": "EMI",
+            "subvention_type": 3,
+            "brand_offer": false
+          }
+        }
+      ]
+    },
+    {
+      "issuer_name": "ICICI BANK",
+      "is_debit_emi_issuer": false,
+      "list_emi_tenure": [
+        {
+          "tenure_id": "icici-6-low",
+          "tenure_in_month": 6,
+          "monthly_installment": 304000,
+          "min_amount_paisa": 500000,
+          "bank_interest_rate": 5.0,
+          "total_offered_discount_cashback_amount": 5000,
+          "loan_amount": 1800000,
+          "auth_amount": 1800000,
+          "offer_scheme": {
+            "scheme_id": "SCH-ICICI-6-LC",
+            "program_type": "EMI",
+            "subvention_type": 2,
+            "brand_offer": false
+          }
+        }
+      ]
+    }
+  ]
+}

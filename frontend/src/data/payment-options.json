@@ -1,0 +1,121 @@
+{
+  "payment_methods": [
+    {
+      "type": "CARD",
+      "label": "Cards",
+      "description": "Standard credit and debit card payments.",
+      "demo_ready": true
+    },
+    {
+      "type": "UPI",
+      "label": "UPI",
+      "description": "Collect payments over supported UPI apps and handles.",
+      "demo_ready": false
+    },
+    {
+      "type": "POINTS",
+      "label": "Reward Points",
+      "description": "Redeem supported loyalty or reward point balances.",
+      "demo_ready": false
+    },
+    {
+      "type": "NETBANKING",
+      "label": "Netbanking",
+      "description": "Redirects customers to their bank for payment authorization.",
+      "demo_ready": false
+    },
+    {
+      "type": "WALLET",
+      "label": "Wallets",
+      "description": "Supports configured wallets for checkout.",
+      "demo_ready": false
+    },
+    {
+      "type": "CREDIT_EMI",
+      "label": "Credit Card EMI",
+      "description": "Installment options for eligible credit cards.",
+      "demo_ready": true
+    },
+    {
+      "type": "DEBIT_EMI",
+      "label": "Debit Card EMI",
+      "description": "Installment options for eligible debit cards.",
+      "demo_ready": true
+    },
+    {
+      "type": "BNPL",
+      "label": "BNPL / Cardless EMI",
+      "description": "Buy now, pay later and cardless affordability flows.",
+      "demo_ready": false
+    }
+  ],
+  "emi_offer_types": [
+    {
+      "type": "NO_COST",
+      "label": "No-Cost EMI",
+      "description": "Interest is absorbed by the bank or brand subvention."
+    },
+    {
+      "type": "LOW_COST",
+      "label": "Low-Cost EMI",
+      "description": "Reduced-interest EMI supported by an active scheme."
+    },
+    {
+      "type": "STANDARD",
+      "label": "Standard EMI",
+      "description": "Regular EMI where the customer pays the interest."
+    }
+  ],
+  "test_cards": [
+    {
+      "name": "HDFC EMI Visa",
+      "network": "VISA",
+      "issuer_bank": "HDFC BANK",
+      "category": "EMI",
+      "card_number": "4000 0000 4000 1000",
+      "expiry": "Any future month/year",
+      "cvv": "Any 3 digits",
+      "demo_ready": true
+    },
+    {
+      "name": "HDFC EMI Mastercard",
+      "network": "MASTERCARD",
+      "issuer_bank": "HDFC BANK",
+      "category": "EMI",
+      "card_number": "5241 8100 0000 0000",
+      "expiry": "Any future month/year",
+      "cvv": "Any 3 digits",
+      "demo_ready": true
+    },
+    {
+      "name": "ICICI EMI Visa",
+      "network": "VISA",
+      "issuer_bank": "ICICI BANK",
+      "category": "EMI",
+      "card_number": "4375 5120 0000 0003",
+      "expiry": "Any future month/year",
+      "cvv": "Any 3 digits",
+      "demo_ready": true
+    },
+    {
+      "name": "Standard Visa Card",
+      "network": "VISA",
+      "issuer_bank": "Sandbox Generic",
+      "category": "CARD",
+      "card_number": "4012 0010 3714 1112",
+      "expiry": "Any future month/year",
+      "cvv": "065",
+      "demo_ready": false
+    },
+    {
+      "name": "Standard Mastercard",
+      "network": "MASTERCARD",
+      "issuer_bank": "Sandbox Generic",
+      "category": "CARD",
+      "card_number": "5200 0000 0000 1096",
+      "expiry": "Any future month/year",
+      "cvv": "123",
+      "demo_ready": false
+    }
+  ]
+}

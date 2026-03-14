@@ -1,0 +1,72 @@
+[
+  {
+    "bin_prefix": "401200",
+    "bank_name": "HDFC BANK",
+    "card_type": "CREDIT",
+    "card_tier": "PREMIUM",
+    "card_network": "VISA"
+  },
+  {
+    "bin_prefix": "400000",
+    "bank_name": "HDFC BANK",
+    "card_type": "CREDIT",
+    "card_tier": "PREMIUM",
+    "card_network": "VISA"
+  },
+  {
+    "bin_prefix": "512345",
+    "bank_name": "ICICI BANK",
+    "card_type": "CREDIT",
+    "card_tier": "GOLD",
+    "card_network": "MASTERCARD"
+  },
+  {
+    "bin_prefix": "437551",
+    "bank_name": "ICICI BANK",
+    "card_type": "CREDIT",
+    "card_tier": "GOLD",
+    "card_network": "VISA"
+  },
+  {
+    "bin_prefix": "524181",
+    "bank_name": "HDFC BANK",
+    "card_type": "CREDIT",
+    "card_tier": "PREMIUM",
+    "card_network": "MASTERCARD"
+  },
+  {
+    "bin_prefix": "411111",
+    "bank_name": "AXIS BANK",
+    "card_type": "DEBIT",
+    "card_tier": "CLASSIC",
+    "card_network": "VISA"
+  },
+  {
+    "bin_prefix": "469000",
+    "bank_name": "HDFC BANK",
+    "card_type": "DEBIT",
+    "card_tier": "CLASSIC",
+    "card_network": "VISA"
+  },
+  {
+    "bin_prefix": "416021",
+    "bank_name": "HDFC BANK",
+    "card_type": "DEBIT",
+    "card_tier": "CLASSIC",
+    "card_network": "VISA"
+  },
+  {
+    "bin_prefix": "601000",
+    "bank_name": "ICICI BANK",
+    "card_type": "DEBIT",
+    "card_tier": "CLASSIC",
+    "card_network": "RUPAY"
+  },
+  {
+    "bin_prefix": "376930",
+    "bank_name": "ICICI BANK",
+    "card_type": "CREDIT",
+    "card_tier": "GOLD",
+    "card_network": "AMEX"
+  }
+]
